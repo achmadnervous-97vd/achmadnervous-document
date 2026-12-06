@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEVANI | Manchester United</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #171717;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #da291c;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #da291c;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 22px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #da291c;
+}
+
+.hero {
+    min-height: 90vh;
+    background:
+    linear-gradient(90deg, #000000e8, #00000088),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h3 {
+    color: #ff4136;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #da291c;
+}
+
+.hero p {
+    color: #ddd;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: #da291c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #da291c;
+    transform: translateY(-5px);
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title span {
+    color: #da291c;
+}
+
+.about {
+    background: #191919;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.9;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #da291c;
+    box-shadow: 0 0 20px #da291c55;
+}
+
+.card .icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #ff4136;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.profile {
+    background: #191919;
+    text-align: center;
+}
+
+.profile p {
+    color: #ddd;
+    line-height: 2;
+}
+
+footer {
+    padding: 25px;
+    background: #080808;
+    text-align: center;
+    color: #aaa;
+    border-top: 2px solid #da291c;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SEVANI 🔴</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#club">Club</a>
+        <a href="#profile">Profile</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>WELCOME TO MY WEBSITE</h3>
+
+        <h1>GLORY <span>MAN UNITED!</span></h1>
+
+        <p>
+            Welcome to my Manchester United fan website.
+            Sebuah tempat untuk para penggemar Setan Merah.
+            One club, one passion, one family.
+            Glory Glory Manchester United!
+        </p>
+
+        <a href="#about" class="btn">EXPLORE NOW</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="title">ABOUT <span>MANCHESTER UNITED</span></h2>
+
+    <p>
+        Manchester United adalah klub sepak bola asal
+        Manchester, Inggris. Klub ini dikenal dengan julukan
+        The Red Devils dan memiliki sejarah panjang,
+        prestasi, serta jutaan penggemar di seluruh dunia.
+        Old Trafford menjadi stadion kebanggaan klub ini.
+    </p>
+</section>
+
+<section id="club">
+    <h2 class="title">OUR <span>PASSION</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🔴</div>
+            <h3>RED DEVILS</h3>
+            <p>Semangat dan kebanggaan menjadi bagian dari Setan Merah.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏟️</div>
+            <h3>OLD TRAFFORD</h3>
+            <p>Stadion legendaris yang menjadi rumah Manchester United.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏆</div>
+            <h3>HISTORY</h3>
+            <p>Sejarah panjang dan perjalanan prestasi Manchester United.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚽</div>
+            <h3>FOOTBALL</h3>
+            <p>Sepak bola bukan hanya permainan, tetapi juga kebanggaan.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="profile" id="profile">
+    <h2 class="title">MY <span>PROFILE</span></h2>
+
+    <p>Nama: Sevani</p>
+    <p>Favorite Club: Manchester United</p>
+    <p>Nickname: Red Devils Fan</p>
+    <p>Motto: Glory Glory Man United!</p>
+</section>
+
+<footer>
+    <p>© 2026 SEVANI | MANCHESTER UNITED FAN PAGE</p>
+    <p>Created with ❤️ by Sevani</p>
+</footer>
+
+</body>
+</html>
